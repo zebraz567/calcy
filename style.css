@@ -1,0 +1,32 @@
+button{
+    width: 70px;
+    background-color: rgba(54, 161, 79);
+    height:70px;
+    border: none;
+    margin:2px;
+    font-size: 50px;
+    border-radius: 15px;
+}
+
+#but{
+    display:grid;
+    grid-template-columns: repeat( 4, 1fr);
+    padding: 20px;
+
+}
+
+#dis{
+    padding: 50px;
+    width:300px;
+    font-size:50px;
+    margin-left:12px;
+    margin-top: 10px;;
+
+}
+
+#calcy{
+    background-color: rgb(96, 112, 99);
+   border-radius: 18px;
+   border: 3px groove;
+   border-color:rgb(34, 37, 35) ;
+}
