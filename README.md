@@ -1,6 +1,6 @@
 This is NotAZebra , the creator of this website.
 
-![Thumbnail](Thumb)
+![Thumbnail](thumb)
 
 
 # About this website!
